@@ -106,7 +106,7 @@ input[type="password"] {
     font-size: 16px;
     color: #333;
     background-color: rgba(255, 255, 255, 0.9);
-    border: solid #c8c8c8;
+    border: 1px;
 }
 
 input[type="text"]:focus,
