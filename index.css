@@ -30,12 +30,12 @@ body {
 
 .fundo-esquerda {
     left: 0;
-    background-image: url(./MeuPortal/imgs/criancas.png);
+    background-image: url(./imgs/criancas.png);
 }
 
 .fundo-direita {
     right: 0;
-    background-image: url(./MeuPortal/imgs/menina.png);
+    background-image: url(./imgs/menina.png);
 }
 
 .login {
